@@ -1,10 +1,12 @@
-﻿namespace starting_C_
+﻿
+namespace starting_C_
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, Wohjrld!");
+            Console.WriteLine("Hello, World!");
+
         }
     }
 }
